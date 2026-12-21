@@ -118,19 +118,6 @@ The following data-cleaning techniques are applied in the project:
 - Examined unusually high and low product prices.
 - Considered currency differences before comparing prices.
 
-## 📊 Exploratory Data Analysis (EDA)
-
-The project explores different aspects of electronics product pricing.
-
-Analysis areas include:
-
-- Product price distribution.
-- Product condition distribution.
-- Product availability.
-- Brand and manufacturer information.
-- Merchant information.
-- Product categories.
-- Price variation across products.
 
 ## 📁 Project Structure
 
