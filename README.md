@@ -118,6 +118,47 @@ The following data-cleaning techniques are applied in the project:
 - Examined unusually high and low product prices.
 - Considered currency differences before comparing prices.
 
+## 📊 Exploratory Data Analysis (EDA)
+
+EDA was performed on the cleaned dataset to understand product pricing and the distribution of product attributes.
+
+### Dataset Summary
+
+- **Records analyzed:** 5,425
+- **Columns analyzed:** 21
+- **Currencies:** 5,424 USD records and 1 CAD record
+- **Exact duplicate rows:** 0
+- **Missing values detected:** 0
+
+### EDA Observations
+
+1. **Price distribution:** Prices range from **$1.00 to $6,999.99**. The median is **$192.25**, while the mean is **$487.81**, indicating a right-skewed distribution where a smaller number of high-priced products raise the average.
+2. **Price range:** The middle 50% of prices fall between **$79.95 and $479.99**.
+3. **Potential outliers:** The IQR method flags **721 USD prices** as potential outliers. These records should be reviewed in context before removal.
+4. **Brands:** Sony (**578 listings**) and Samsung (**559 listings**) are the most frequently represented brands, followed by Apple, Yamaha, and Pioneer.
+5. **Availability:** **5,144 products** are marked “In Stock.”
+6. **Condition:** **5,171 products** are listed as “New.”
+7. **Sale status:** **1,319 products** are marked as sale listings. Sale listings have a higher mean listed price in this dataset, but product mix may explain the difference.
+8. **Shipping:** Shipping labels vary, and **2,234 records** have shipping marked as “Unknown.”
+9. **Date coverage:** Price observations span 2014–2018, so the dataset represents historical listings rather than current market prices.
+
+### Visualizations
+
+The notebook includes these visualizations:
+
+- **Price Distribution Histogram** — shows the frequency and shape of product prices.
+- **Price Distribution Histogram with KDE** — adds a smoothed density curve to the price distribution.
+- **Price Box Plot** — highlights the median, spread, and potential extreme values.
+- **USD Price Box Plot** — focuses the outlier view on USD-denominated records.
+
+### Interpretation Notes
+
+- Price comparisons should use a consistent currency. The single CAD record should be excluded from USD comparisons or converted first.
+- Potential outliers are not automatically errors; expensive products may have valid high prices.
+- Brand and manufacturer names contain some capitalization variations, which can split counts across labels.
+- Availability, condition, and sale groups have different sample sizes and product mixes, so their average prices should be interpreted carefully.
+
+
 
 ## 📁 Project Structure
 
