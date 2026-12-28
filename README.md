@@ -130,6 +130,28 @@ EDA was performed on the cleaned dataset to understand product pricing and the d
 - **Exact duplicate rows:** 0
 - **Missing values detected:** 0
 
+
+### 6.1 Univariate Analysis
+
+Univariate analysis examines individual variables to understand their distribution and frequency.
+
+**Analysis performed:** Descriptive statistics, frequency tables, histogram, boxplot, count plot and pie chart.
+
+### 6.2 Bivariate Analysis
+
+Bivariate analysis examines relationships between two variables.
+
+**Analysis performed:** Product Condition vs Price, Brand vs Price, Sale Status vs Price and Condition vs Sale Status.
+
+**Visualizations used:** Bar chart, boxplot, count plot, stacked bar chart and violin plot.
+
+### 6.3 Multivariate Analysis
+
+Multivariate analysis examines relationships among multiple variables.
+
+**Analysis performed:** Brand, Condition and Price; Average Price by Product Condition and Sale Status; and Numerical Correlation Analysis.
+
+**Visualizations used:** Grouped bar chart, grouped boxplot and correlation heatmap.
 ### EDA Observations
 
 1. **Price distribution:** Prices range from **$1.00 to $6,999.99**. The median is **$192.25**, while the mean is **$487.81**, indicating a right-skewed distribution where a smaller number of high-priced products raise the average.
