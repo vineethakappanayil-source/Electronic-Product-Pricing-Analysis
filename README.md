@@ -180,7 +180,39 @@ The notebook includes these visualizations:
 - Brand and manufacturer names contain some capitalization variations, which can split counts across labels.
 - Availability, condition, and sale groups have different sample sizes and product mixes, so their average prices should be interpreted carefully.
 
+### Key Insights
 
+- Product Condition: New products dominate the dataset, with 5,171 listings (approximately 95.3%).
+- Brand Distribution: Sony has the highest number of listings (578), followed by Samsung (559).
+- Product Availability: Most products (5,144) are listed as In Stock.
+- Price Distribution: The mean price is approximately $487.81, while the median is $192.25, indicating a right-skewed distribution.
+- Pricing Patterns: LG has the highest average price among the top 10 brands, while Logitech has the lowest. Sale-tagged products also show a higher average listed price than non-sale products.
+
+### Recommendations
+
+- Pricing Strategy: Compare average and median prices across brands before setting product prices.
+
+- Brand Strategy: Analyse popular brands such as Sony and Samsung to support inventory planning.
+
+- Product Condition: Analyse new, used and refurbished products separately.
+
+- Discount Strategy: Compare regular and sale prices of similar products before offering discounts.
+
+- Inventory Management: Monitor product availability and investigate high-priced outliers.
+
+### Limitations
+
+- The dataset contains multiple currencies, which may affect direct price comparisons.
+
+- Some product information was missing or inconsistent in the original dataset.
+
+- The analysis is based on available product listings, not actual sales transactions.
+
+- Customer demand, sales volume and customer ratings are not fully available.
+
+- High-priced outliers may influence average price calculations.
+
+- Correlation indicates relationships between variables but does not establish causation.
 
 ## 📁 Project Structure
 
@@ -225,6 +257,16 @@ jupyter notebook
 **Step 5:** Open `Electronics_Product_Pricing.ipynb` and run all cells.
 
 Make sure the original dataset CSV is available in the project directory and update the dataset file path in the notebook if necessary.
+
+## Conclusion
+
+This project demonstrates the use of Python for data cleaning, preprocessing, statistical analysis and data visualisation.
+
+The analysis identifies important patterns in electronics product pricing across brands, product conditions, availability and sale status.
+
+Overall, this project provides practical experience in Exploratory Data Analysis and demonstrates how data-driven insights can support better pricing, inventory and business decisions.
+
+
 
 ## 📤 Output
 
